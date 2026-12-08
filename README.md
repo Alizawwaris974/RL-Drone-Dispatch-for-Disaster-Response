@@ -5,12 +5,6 @@
 
 A reinforcement-learning research project for coordinating battery-constrained drones in a simulated post-disaster environment. The project implements a cooperative 2D grid-world, dynamic fire and flood hazards, victim and hazard sensing, reporting to a command center, baseline policies, MAPPO training, evaluation, plots, failure analysis, and replay animation.
 
-<p align="center">
-  <img src="out/mappo_run.gif" alt="Animated replay of a trained MAPPO drone team" width="760">
-</p>
-
-<p align="center"><em>Animated replay generated from the trained MAPPO policy.</em></p>
-
 ## Overview
 
 A team of drones explores a disaster area, searches for victims and hazards, reports detections to a command center, avoids collisions, and manages limited battery. The system is designed to study cooperative dispatch under uncertainty and partial observability.
